@@ -27,7 +27,7 @@ May use as testing code
 
 
 <details>
-  <summary>▶ Me</summary>
+  <summary> Me</summary>
 
  1
  2
