@@ -3,22 +3,25 @@ May use as testing code
 
 
 
-<table width="100%">
+
+<div align="center">
+<table>
   <tr>
-    <td width="25%" align="center">
-      <img src="./images/left.png" width="150" height="150">
+    <td width="200" align="center">
+      <img src="LINK_ANH_TRAI" width="150" height="150" />
     </td>
-
-    <td width="50%" align="center">
-      <b>YOUR TEXT HERE</b>
+    <td width="300" align="center">
+      <h3>HELLO THERE!</h3>
+      Welcome to my GitHub profile!
       <br><br>
-      Welcome to my profile!!
+      Feel free to explore!
     </td>
-
-    <td width="25%" align="center">
-      <img src="./images/right.png" width="150" height="150">
+    <td width="200" align="center">
+      <img src="LINK_ANH_PHAI" width="150" height="150" />
     </td>
   </tr>
 </table>
+</div>
+
 
 
