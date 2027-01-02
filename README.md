@@ -2,21 +2,23 @@ May use as testing code
 
 
 
-<table>
+
+<table width="100%">
   <tr>
-    <td width="200" align="center">
-      <img src="LINK_ẢNH_1" width="150" height="150">
+    <td width="25%" align="center">
+      <img src="./images/left.png" width="150" height="150">
     </td>
 
-    <td align="center">
-      YOUR TEXT HERE!!
-      <br>
-      Welcome to my profile!
+    <td width="50%" align="center">
+      <b>YOUR TEXT HERE</b>
+      <br><br>
+      Welcome to my profile!!
     </td>
 
-    <td width="200" align="center">
-      <img src="LINK_ẢNH_2" width="150" height="150">
+    <td width="25%" align="center">
+      <img src="./images/right.png" width="150" height="150">
     </td>
   </tr>
 </table>
+
 
