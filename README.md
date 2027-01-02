@@ -29,11 +29,8 @@ May use as testing code
 <details>
   <summary> Me</summary>
 
- 1
- .
- 2
- .
- 3
+<img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/87489d0d-5d38-40a9-8d23-2ca9535abe97" />
+
 
 </details>
 
